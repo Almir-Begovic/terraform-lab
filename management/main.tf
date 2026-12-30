@@ -11,9 +11,9 @@ provider "spacelift" {}
 
 locals {
   accounts = {
-    dev     = "<dev account id>"
-    staging = "<staging account id>"
-    prod    = "<prod account id>"
+    dev     = "600570829972"
+    staging = "946498166614"
+    prod    = "348723585900"
   }
 }
 
