@@ -23,7 +23,7 @@ resource "aws_iam_role" "spacelift" {
       Action    = "sts:AssumeRole"
       Principal = { AWS = "324880187172" } # Spacelift's AWS account
       Condition = {
-        StringLike = { "sts:ExternalId" = "almir-begovic@*@${local.stack}@*" }
+        StringLike = { "sts:ExternalId" = "Almir-Begovic@*@${local.stack}@*" }
       }
     }]
   })
